@@ -50,6 +50,7 @@ ktor-openApiSchema = { module = "io.ktor:ktor-openapi-schema", version.ref = "kt
 
 ktor-json = { module = "io.ktor:ktor-serialization-kotlinx-json", version.ref = "ktor" }
 logback = { module = "ch.qos.logback:logback-classic", version.ref = "logback" }
+hotswapAgent = { module = "org.hotswapagent:hotswap-agent", version.ref = "hotswapAgent" }
 
 [plugins]
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
